@@ -4,8 +4,8 @@
 
 Small and mid-sized machining and sheet-metal shops spend hours per day on the work *around* a quotation: reading e-mails, checking drawings, chasing missing information, typing data into tools and writing the offer. This assistant takes a customer enquiry from the incoming e-mail all the way to a finished, editable quotation.
 
-**Role:** sole developer, designed and built the complete technical product. Business development is handled by a co-founder.
-**Status:** working prototype, demonstrated end to end with real enquiries from turning and sheet-metal shops, preparing the first pilot.
+**Role:** sole developer, designed and built the complete technical product.
+**Status:** working prototype, demonstrated end to end with real enquiries from turning and sheet-metal shops; validated with several manufacturing shops, and a first pilot was in preparation.
 
 ## How it works
 
